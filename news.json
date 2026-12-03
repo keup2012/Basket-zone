@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-02T11:20:50.434444+00:00",
+    "updated": "2026-12-03T13:52:33.958788+00:00",
     "articles": [
         {
             "title": "How to Watch: Local viewing options for the 2026-27 Season",
@@ -40,6 +40,14 @@
             "date": "",
             "source": "NBA.com",
             "image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png"
+        },
+        {
+            "title": "2026-27 NBA player & coach pronunciation guide",
+            "description": "Learn how to pronounce player and coach names by listening to the audio of each respective player or coach pronouncing his name",
+            "link": "https://www.nba.com/news/2026-27-nba-player-pronunciation-guide",
+            "date": "",
+            "source": "NBA.com",
+            "image": "https://cdn.nba.com/manage/2023/04/nba-app-pregame.jpg"
         },
         {
             "title": "Starting 5 Daily Newsletter",
@@ -85,14 +93,6 @@
             "title": "Nba Mailbag",
             "description": "Read the latest news and articles for Nba Mailbag",
             "link": "https://www.nba.com/news/category/nba-mailbag",
-            "date": "",
-            "source": "NBA.com",
-            "image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png"
-        },
-        {
-            "title": "2026-27 Official NBA Guide",
-            "description": "Official NBA Guide | 2026-27 Edition",
-            "link": "https://www.nba.com/news/nba-guide",
             "date": "",
             "source": "NBA.com",
             "image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png"
