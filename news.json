@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-30T03:46:18.782554+00:00",
+    "updated": "2026-12-30T11:20:12.739409+00:00",
     "articles": [
         {
             "title": "How to Watch: Local viewing options for the 2026-27 Season",
@@ -58,6 +58,14 @@
             "image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png"
         },
         {
+            "title": "Power Rankings",
+            "description": "Read the latest news and articles for Power Rankings",
+            "link": "https://www.nba.com/news/category/power-rankings",
+            "date": "",
+            "source": "NBA.com",
+            "image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png"
+        },
+        {
             "title": "Kia Race To The Mvp Ladder",
             "description": "Read the latest news and articles for Kia Race To The Mvp Ladder",
             "link": "https://www.nba.com/news/category/kia-race-to-the-mvp-ladder",
@@ -88,14 +96,6 @@
             "date": "",
             "source": "NBA.com",
             "image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png"
-        },
-        {
-            "title": "2026-27 Official NBA Guide",
-            "description": "Official NBA Guide | 2026-27 Edition",
-            "link": "https://www.nba.com/news/nba-guide",
-            "date": "",
-            "source": "NBA.com",
-            "image": "https://cdn.nba.com/logos/nba/fallback/articles/fallback.png"
         }
     ]
 }
